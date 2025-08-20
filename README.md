@@ -22,7 +22,9 @@ ls -l ./html/index.html
 ## Step 2: Create a pod
 
 ```bash
-podman pod create --name helloworld-pod --publish 8080:8080
+podman pod create \
+  --name helloworld-pod \
+  --publish 8080:8080
 ```
 
 > By default, the ubi/nginx-120 `/etc/nginx/nginx.conf` listens on 8080
